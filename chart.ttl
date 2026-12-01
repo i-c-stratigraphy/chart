@@ -1058,6 +1058,36 @@ strat:Stratigraphic
         "地层学"@zh ;
 .
 
+strat:Supereonothem
+    skos:prefLabel
+        "Supereonotem"@az ,
+        "Supereonotema"@ca ,
+        "Supereontém"@cs ,
+        "Superäonothem"@de ,
+        "Supereonothem"@en ,
+        "Supereonotema"@es ,
+        "Supereonotema"@es-a ,
+        "Supereontema"@eu ,
+        "Supereonoteemi"@fi ,
+        "Superéonothème"@fr ,
+        "Szupereonotéma"@hu ,
+        "Supereonotem"@id ,
+        "Supereonotema"@it ,
+        "超累界"@ja ,
+        "초누대층"@ko ,
+        "Supereonotema"@lt ,
+        "Supereonotheem"@nl ,
+        "Supereonotheem"@nl-be ,
+        "Supereonotem"@no ,
+        "Supereonotem"@pl ,
+        "Supereonotema"@pt-br ,
+        "Supereonotema"@pt-pt ,
+        "Суперэонотема"@ru ,
+        "Supereontem"@sk ,
+        "Süper eonotem"@tr ,
+        "超宇"@zh ;
+.
+
 strat:System
     skos:prefLabel
         "Sistem"@az ,

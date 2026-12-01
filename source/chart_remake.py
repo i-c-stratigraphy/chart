@@ -215,6 +215,7 @@ def make_vocpub_version(g):
         STRAT.Stage,
         STRAT.Stratigraphic,
         STRAT.System,
+        STRAT.Supereonothem,
         STRAT.Upper,
         VIS.ChartTitle,
         VIS.ColumnHeadings,
