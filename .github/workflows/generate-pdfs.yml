@@ -24,6 +24,14 @@ jobs:
         with:
           chrome-version: stable
 
+      - name: Install fonts for Japanese, Korean and Chinese PDFs
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-cjk
+          fc-match sans-serif:lang=ja
+          fc-match sans-serif:lang=ko
+          fc-match sans-serif:lang=zh-cn
+
       - name: Download chart-ui build
         uses: actions/download-artifact@v4
         with:
